@@ -1,0 +1,16 @@
+{
+  "name": "BG Solutions",
+  "short_name": "BG Solutions",
+  "description": "Recruitment, remote staffing and business consulting for Irish employers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#253959",
+  "icons": [
+    {
+      "src": "/assets/favicon.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}

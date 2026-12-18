@@ -1,0 +1,7 @@
+# BG Solutions review build. Page-level noindex remains until production launch approval.
+User-agent: *
+Allow: /
+
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+Sitemap: https://www.bgrecruitment.ie/sitemap.xml
